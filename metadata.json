@@ -1,0 +1,6 @@
+{
+  "name": "Petshed — Bangladesh Pet Adoption & Shelter System",
+  "description": "Bangladesh's largest animal shelter and pet adoption platform. Adopt rescued dogs and cats, support shelter projects, and manage adoptions across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
